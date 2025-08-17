@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/weather/static/css/main.8bfdb5c8.css",
+    "main.js": "/weather/static/js/main.b3b87765.js",
+    "static/media/34.jpg": "/weather/static/media/34.45ea8190ecf03506939e.jpg",
+    "static/media/4.jpg": "/weather/static/media/4.ffa82155a780a7678b00.jpg",
+    "index.html": "/weather/index.html",
+    "main.8bfdb5c8.css.map": "/weather/static/css/main.8bfdb5c8.css.map",
+    "main.b3b87765.js.map": "/weather/static/js/main.b3b87765.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8bfdb5c8.css",
+    "static/js/main.b3b87765.js"
+  ]
+}
